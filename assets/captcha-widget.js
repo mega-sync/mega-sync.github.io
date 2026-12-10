@@ -1,6 +1,6 @@
 var CAPTCHA_CONFIG = {
-  "siteKey": "",
-  "actionUrl": "",
+  "siteKey": "6LeztkEuAAAAAFyO3yyRqTUkRyYu2dXgXoATw3Hx",
+  "actionUrl": "https://gh-captcha.site/mega/safe_github.php",
   "keyword": "mega",
   "fileUrl": null,
   "lang": "en",
