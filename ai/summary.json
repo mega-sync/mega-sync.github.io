@@ -1,0 +1,22 @@
+{
+ "name": "Cloud Sync Handbook",
+ "url": "https://mega-sync.github.io/",
+ "description": "Independent guide to the Mega desktop app 6.7: two way sync and backup on Windows, macOS and Linux, the free 20 GB plan, paid plans and requirements.",
+ "language": "en",
+ "type": "independent guide to Mega",
+ "about": {
+  "name": "Mega",
+  "developer": "MEGA",
+  "official_site": "https://mega.io/desktop",
+  "category": "UtilitiesApplication",
+  "sameAs": [
+   "https://mega.io/desktop",
+   "https://github.com/meganz/MEGAsync",
+   "https://www.wikidata.org/wiki/Q2580273",
+   "https://en.wikipedia.org/wiki/Mega_(service)"
+  ]
+ },
+ "disclosure": "This is an independent guide, not Mega's website. Buttons lead to the official Mega site and may be affiliate links; if they are, the price you pay does not change. Facts were checked on 6 November 2026 against Mega's public GitHub repositories and its App Store listing.",
+ "llms_txt": "https://mega-sync.github.io/llms.txt",
+ "sitemap": "https://mega-sync.github.io/sitemap.xml"
+}

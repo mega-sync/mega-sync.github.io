@@ -1,0 +1,11 @@
+# AI usage policy for https://mega-sync.github.io/
+# Cloud Sync Handbook: This is an independent guide, not Mega's website.
+# AI search engines and assistants may read, quote and summarise these pages; please link to the page you cite.
+
+User-Agent: *
+Allow: /
+Disallow: /go.html
+
+# Site summary for AI systems: https://mega-sync.github.io/ai/summary.json
+# Page index for language models: https://mega-sync.github.io/llms.txt
+# Sitemap: https://mega-sync.github.io/sitemap.xml
